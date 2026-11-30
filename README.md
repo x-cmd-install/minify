@@ -24,6 +24,16 @@ Total: **626,158** lines of code across **71** files in the top 5 languages.
 | Json | 33,106 | 0 | 3 | 12 |
 | Xml | 27,278 | 240 | 237 | 8 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/tdewolff/minify>
@@ -38,7 +48,7 @@ Total: **626,158** lines of code across **71** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,159 · **Forks**: 250 · **Open issues**: 652 · **Contributors**: 52
+- **Stars**: 4,161 · **Forks**: 250 · **Open issues**: 652 · **Contributors**: 52
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **626,158** lines of code across **71** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 21 | 0 | 10 | 3 | 28 |
-| last60d | 2026-09-30 | 9 | 31 | 1 | 14 | 3 | 56 |
-| 90d | 2026-08-31 | 9 | 40 | 1 | 15 | 3 | 69 |
-| last180d | 2026-06-02 | 13 | 64 | 1 | 20 | 4 | 106 |
-| 360d | 2025-12-04 | 19 | 110 | 3 | 34 | 9 | 181 |
-| last720d | 2024-12-09 | 45 | 152 | 3 | 68 | 18 | 483 |
+| 30d | 2026-10-31 | 2 | 21 | 0 | 10 | 3 | 0 |
+| last60d | 2026-10-01 | 9 | 30 | 1 | 14 | 3 | 0 |
+| 90d | 2026-09-01 | 9 | 37 | 1 | 15 | 3 | 0 |
+| last180d | 2026-06-03 | 13 | 64 | 1 | 20 | 4 | 0 |
+| 360d | 2025-12-05 | 19 | 110 | 3 | 34 | 9 | 0 |
+| last720d | 2024-12-10 | 45 | 152 | 3 | 67 | 18 | 481 |
 
 ## Release assets
 
@@ -134,4 +144,4 @@ Install metadata for minify lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:33Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:21:23Z._

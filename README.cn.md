@@ -24,6 +24,16 @@ x install minify
 | Json | 33,106 | 0 | 3 | 12 |
 | Xml | 27,278 | 240 | 237 | 8 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.5 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/tdewolff/minify>
@@ -38,7 +48,7 @@ x install minify
 
 ## 流行度
 
-- **Star**: 4,159 · **Fork**: 250 · **开放 issue**: 652 · **贡献者**: 52
+- **Star**: 4,161 · **Fork**: 250 · **开放 issue**: 652 · **贡献者**: 52
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install minify
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 21 | 0 | 10 | 3 | 28 |
-| last60d | 2026-09-30 | 9 | 31 | 1 | 14 | 3 | 56 |
-| 90d | 2026-08-31 | 9 | 40 | 1 | 15 | 3 | 69 |
-| last180d | 2026-06-02 | 13 | 64 | 1 | 20 | 4 | 106 |
-| 360d | 2025-12-04 | 19 | 110 | 3 | 34 | 9 | 181 |
-| last720d | 2024-12-09 | 45 | 152 | 3 | 68 | 18 | 483 |
+| 30d | 2026-10-31 | 2 | 21 | 0 | 10 | 3 | 0 |
+| last60d | 2026-10-01 | 9 | 30 | 1 | 14 | 3 | 0 |
+| 90d | 2026-09-01 | 9 | 37 | 1 | 15 | 3 | 0 |
+| last180d | 2026-06-03 | 13 | 64 | 1 | 20 | 4 | 0 |
+| 360d | 2025-12-05 | 19 | 110 | 3 | 34 | 9 | 0 |
+| last720d | 2024-12-10 | 45 | 152 | 3 | 67 | 18 | 481 |
 
 ## Release 资产
 
@@ -134,4 +144,4 @@ minify 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:29:34Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:21:23Z._
