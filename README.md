@@ -26,13 +26,13 @@ Total: **626,158** lines of code across **71** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.5 / 10**
+Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 311 · **Open PRs**: 5 · **Closed issues**: 617 · **Open issues**: 35 · **Commits**: 2875
+- **Releases**: 170 · **Merged PRs**: 311 · **Open PRs**: 10 · **Closed issues**: 617 · **Open issues**: 35 · **Commits**: 2875
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 16 | 2 | 10 | 3 | 21 |
-| last60d | 2026-10-02 | 9 | 30 | 3 | 14 | 3 | 48 |
-| 90d | 2026-09-02 | 9 | 37 | 3 | 15 | 3 | 65 |
-| last180d | 2026-06-04 | 13 | 64 | 3 | 20 | 4 | 106 |
-| 360d | 2025-12-06 | 19 | 110 | 5 | 34 | 9 | 176 |
-| last720d | 2024-12-11 | 45 | 152 | 5 | 67 | 18 | 481 |
+| 30d | 2026-11-02 | 2 | 15 | 7 | 10 | 3 | 21 |
+| last60d | 2026-10-03 | 9 | 30 | 8 | 14 | 3 | 48 |
+| 90d | 2026-09-03 | 9 | 37 | 8 | 15 | 3 | 65 |
+| last180d | 2026-06-05 | 13 | 64 | 8 | 20 | 4 | 106 |
+| 360d | 2025-12-07 | 19 | 110 | 10 | 34 | 9 | 176 |
+| last720d | 2024-12-12 | 45 | 152 | 10 | 67 | 18 | 481 |
 
 ## Release assets
 
@@ -144,4 +144,4 @@ Install metadata for minify lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:09:46Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:19:11Z._

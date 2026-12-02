@@ -26,13 +26,13 @@ x install minify
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.5 / 10**
+总评分: **5.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/11 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -52,18 +52,18 @@ x install minify
 
 ## 累计统计
 
-- **发布数**: 170 · **已合并 PR**: 311 · **开放 PR**: 5 · **已关闭 issue**: 617 · **开放 issue**: 35 · **提交数**: 2875
+- **发布数**: 170 · **已合并 PR**: 311 · **开放 PR**: 10 · **已关闭 issue**: 617 · **开放 issue**: 35 · **提交数**: 2875
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 16 | 2 | 10 | 3 | 21 |
-| last60d | 2026-10-02 | 9 | 30 | 3 | 14 | 3 | 48 |
-| 90d | 2026-09-02 | 9 | 37 | 3 | 15 | 3 | 65 |
-| last180d | 2026-06-04 | 13 | 64 | 3 | 20 | 4 | 106 |
-| 360d | 2025-12-06 | 19 | 110 | 5 | 34 | 9 | 176 |
-| last720d | 2024-12-11 | 45 | 152 | 5 | 67 | 18 | 481 |
+| 30d | 2026-11-02 | 2 | 15 | 7 | 10 | 3 | 21 |
+| last60d | 2026-10-03 | 9 | 30 | 8 | 14 | 3 | 48 |
+| 90d | 2026-09-03 | 9 | 37 | 8 | 15 | 3 | 65 |
+| last180d | 2026-06-05 | 13 | 64 | 8 | 20 | 4 | 106 |
+| 360d | 2025-12-07 | 19 | 110 | 10 | 34 | 9 | 176 |
+| last720d | 2024-12-12 | 45 | 152 | 10 | 67 | 18 | 481 |
 
 ## Release 资产
 
@@ -144,4 +144,4 @@ minify 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:09:47Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:19:12Z._
