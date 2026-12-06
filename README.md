@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,162 · **Forks**: 251 · **Open issues**: 653 · **Contributors**: 52
+- **Stars**: 4,163 · **Forks**: 251 · **Open issues**: 653 · **Contributors**: 52
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 15 | 7 | 10 | 4 | 21 |
-| last60d | 2026-10-06 | 7 | 28 | 8 | 14 | 4 | 48 |
-| 90d | 2026-09-06 | 9 | 36 | 8 | 15 | 4 | 65 |
-| last180d | 2026-06-08 | 13 | 63 | 8 | 20 | 5 | 106 |
-| 360d | 2025-12-10 | 18 | 110 | 10 | 34 | 10 | 176 |
-| last720d | 2024-12-15 | 45 | 152 | 10 | 66 | 17 | 481 |
+| 30d | 2026-11-06 | 1 | 14 | 7 | 10 | 4 | 21 |
+| last60d | 2026-10-07 | 7 | 28 | 8 | 14 | 4 | 48 |
+| 90d | 2026-09-07 | 9 | 36 | 8 | 15 | 4 | 65 |
+| last180d | 2026-06-09 | 13 | 63 | 8 | 20 | 5 | 106 |
+| 360d | 2025-12-11 | 18 | 110 | 10 | 34 | 10 | 176 |
+| last720d | 2024-12-16 | 45 | 152 | 10 | 66 | 16 | 481 |
 
 ## Release assets
 
@@ -144,4 +144,4 @@ Install metadata for minify lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:39:25Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:26:41Z._
