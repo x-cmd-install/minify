@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 742,
       "digest": "sha256:0671f9e4da19d66c7f17b475b929cbe7bb86c3a1a60c3a8dcf1f0092e997b3d4",
-      "download_count": 518,
+      "download_count": 549,
       "created_at": "2026-11-16T18:03:59Z",
       "updated_at": "2026-11-16T18:04:00Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3516896,
       "digest": "sha256:1b69a4756395ec67b553e5e597e3e6be6592f93acbe5daa0c57d2478fe539d1c",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-16T18:04:02Z",
       "updated_at": "2026-11-16T18:04:03Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify-deps.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2325417,
       "digest": "sha256:4b28a107fb44ea6ef7c7f348bdc622e3fa07869f33bd70a66c5996d02e810bc1",
-      "download_count": 26,
+      "download_count": 31,
       "created_at": "2026-11-16T18:04:00Z",
       "updated_at": "2026-11-16T18:04:01Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2137117,
       "digest": "sha256:1bc11f15d947596e3a7cc775c11a536acb7edbc54c621d3f673fe8575da16e78",
-      "download_count": 218,
+      "download_count": 228,
       "created_at": "2026-11-16T18:04:01Z",
       "updated_at": "2026-11-16T18:04:02Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2294389,
       "digest": "sha256:bf5908d0266e6bca31e2d89d7ee9ab537f7a4770578382b5120cbf23dc17b2cf",
-      "download_count": 7007,
+      "download_count": 7926,
       "created_at": "2026-11-16T18:04:04Z",
       "updated_at": "2026-11-16T18:04:04Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2063885,
       "digest": "sha256:7c7353a11e275186b2c870459ee6bb8170cf56ee7ab1c9715733ac873f914a74",
-      "download_count": 346,
+      "download_count": 424,
       "created_at": "2026-11-16T18:04:04Z",
       "updated_at": "2026-11-16T18:04:05Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2373277,
       "digest": "sha256:d3b396dbe32c9bd26c55c396c20c3bb49f5e070408f7a679c9309151d342a22d",
-      "download_count": 287,
+      "download_count": 312,
       "created_at": "2026-11-16T18:04:07Z",
       "updated_at": "2026-11-16T18:04:08Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/minify_windows_amd64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2177312,
       "digest": "sha256:2134e4730dabe4982c760b429fd6d45931add1d30107248013ec426215a31a4e",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp310-cp310-macosx_10_9_x86_64.whl"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 4148043,
       "digest": "sha256:b7674fcfb9bfb9aae3ef62794e83bd178047b3ec6ae6ccb81e556cda33428366",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3783519,
       "digest": "sha256:a1f22d48e0e269e84c86215c11a273787ae315271063f954f804b4c2d823f77e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3496573,
       "digest": "sha256:928cc759e48e8d3c1ea2fbe432dc1fddeb9dd2b54e32ed1850aef28d44b41403",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp310-cp310-musllinux_1_2_aarch64.whl"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 3864414,
       "digest": "sha256:417aef94d219bc9eef1bb201da01f981ed8a0a319f39c9bc857018bfb5b8ff53",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:18Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp310-cp310-musllinux_1_2_x86_64.whl"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2177312,
       "digest": "sha256:bf31ce5a19888d1d603e72e5f9b00f59112aeecaac26a934b012edfc6da18bd2",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp311-cp311-macosx_10_9_x86_64.whl"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 3783519,
       "digest": "sha256:bb5a355825b8c1afccdf8c0bd8822a0c1a94cb84840ba1d87156ee8ca784f0c8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 3496573,
       "digest": "sha256:4b630283fcbc9b6eceacfd38efd6f4991fc0656049a31cc9103784e0a322f891",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp312-cp312-musllinux_1_2_aarch64.whl"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 3815489,
       "digest": "sha256:b5db971b58dbe8c718d19fe21665d48ba23be00d4fb1806a0aa093bf875cd530",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:18Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp312-cp312-win_amd64.whl"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 2177316,
       "digest": "sha256:8d6868472b9d6b303acca319da0c827593b1eaf0c93f3777c2d5ee8a6b089f57",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp313-cp313-macosx_10_13_x86_64.whl"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 4148043,
       "digest": "sha256:60b8bda1f2a8d15ad94197b310d862dd187eb2d680b77c59f15f6c437c151d06",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:18Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 3864415,
       "digest": "sha256:9e4d9a12287aad383701fe3d6b87b70694e3544f36e5bfce3e8a08270eb97542",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp313-cp313-musllinux_1_2_x86_64.whl"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 2177315,
       "digest": "sha256:25e734000a9032afb2eae9c0c2883f96ac2d27aa3457cb6b4c5f10e6072153a1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp314-cp314-macosx_10_15_x86_64.whl"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 4148042,
       "digest": "sha256:cd5c7e215219949bcd4ab0b828345be5b6748c4e99900810f02ac554b58dc344",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 2177318,
       "digest": "sha256:c5d9fcc75a34336e3359b8e309ef480e38ef0b99fcd6f28e1f9243511126ca0c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp314-cp314t-macosx_10_15_x86_64.whl"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 3496573,
       "digest": "sha256:f8bea0c982bafa1f47c70e2c852a4c01c7bf3df70bd71bd7a3b42364fa041d29",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:18Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp314-cp314t-musllinux_1_2_aarch64.whl"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 3864414,
       "digest": "sha256:c428ba2d7346d43a4ec0098181af87fce68750620d6bf087f0d28fdc02f55792",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp314-cp314t-musllinux_1_2_x86_64.whl"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 4148044,
       "digest": "sha256:c46811dd18b8cb2b4ab5326e738893ffea0eba404f723f636485f1cc92ad4182",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 2177314,
       "digest": "sha256:cdb4bcbf93a8b969f6fbefc7cbdc903e8d56ae7c3b61e2d7c26f6fe5fbb9b18a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp39-cp39-macosx_10_9_x86_64.whl"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 3783518,
       "digest": "sha256:689c74b3377a34dac82acf2647bd5daac1368982fd11636a35a71214c4c2b379",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 3815486,
       "digest": "sha256:f8f6d4ad6213a02b0e56b4c6023aaae99122da3baa0e4be36014d954c148d17e",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T18:06:16Z",
       "updated_at": "2026-11-16T18:06:17Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.0/tdewolff_minify-2.25.0-cp39-cp39-win_amd64.whl"
