@@ -14,7 +14,7 @@ x install minify
 
 ## Code insight
 
-Total: **626,158** lines of code across **71** files in the top 5 languages.
+Total: **626,171** lines of code across **71** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.25.0` (2026-11-16)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-12-16
 - **Assets in release**: 65
 
 ## Popularity
 
-- **Stars**: 4,164 · **Forks**: 250 · **Open issues**: 653 · **Contributors**: 52
+- **Stars**: 4,164 · **Forks**: 250 · **Open issues**: 653 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 311 · **Open PRs**: 11 · **Closed issues**: 617 · **Open issues**: 36 · **Commits**: 2875
+- **Releases**: 170 · **Merged PRs**: 312 · **Open PRs**: 11 · **Closed issues**: 617 · **Open issues**: 36 · **Commits**: 2877
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 2 | 8 | 2 | 1 | 1 |
-| last60d | 2026-10-17 | 5 | 26 | 8 | 13 | 4 | 33 |
-| 90d | 2026-09-17 | 9 | 34 | 9 | 15 | 4 | 60 |
-| last180d | 2026-06-19 | 13 | 62 | 9 | 20 | 5 | 106 |
-| 360d | 2025-12-21 | 18 | 108 | 11 | 34 | 10 | 174 |
-| last720d | 2024-12-26 | 45 | 152 | 11 | 65 | 16 | 481 |
+| 30d | 2026-11-17 | 0 | 2 | 8 | 0 | 1 | 2 |
+| last60d | 2026-10-18 | 5 | 22 | 8 | 13 | 4 | 34 |
+| 90d | 2026-09-18 | 9 | 35 | 9 | 15 | 4 | 61 |
+| last180d | 2026-06-20 | 13 | 63 | 9 | 20 | 5 | 107 |
+| 360d | 2025-12-22 | 18 | 109 | 11 | 34 | 10 | 175 |
+| last720d | 2024-12-27 | 45 | 153 | 11 | 65 | 16 | 483 |
 
 ## Release assets
 
@@ -144,4 +144,4 @@ Install metadata for minify lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:52:17Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:04:46Z._
