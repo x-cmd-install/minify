@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 8 | 0 | 1 | 2 |
-| last60d | 2026-10-18 | 5 | 22 | 8 | 13 | 4 | 34 |
-| 90d | 2026-09-18 | 9 | 35 | 9 | 15 | 4 | 61 |
-| last180d | 2026-06-20 | 13 | 63 | 9 | 20 | 5 | 107 |
-| 360d | 2025-12-22 | 18 | 109 | 11 | 34 | 10 | 175 |
-| last720d | 2024-12-27 | 45 | 153 | 11 | 65 | 16 | 483 |
+| 30d | 2026-11-18 | 0 | 2 | 8 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 4 | 22 | 8 | 13 | 4 | 0 |
+| 90d | 2026-09-19 | 9 | 35 | 9 | 14 | 4 | 0 |
+| last180d | 2026-06-21 | 13 | 63 | 9 | 20 | 5 | 0 |
+| 360d | 2025-12-23 | 18 | 109 | 11 | 34 | 10 | 0 |
+| last720d | 2024-12-28 | 45 | 153 | 11 | 64 | 16 | 483 |
 
 ## Release assets
 
@@ -144,4 +144,4 @@ Install metadata for minify lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:04:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:31Z._
