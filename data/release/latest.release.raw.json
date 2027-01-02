@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 742,
       "digest": "sha256:485db6523731a20b8d3e36b4c265fe1053e7bee7f85c78ea26dcf554c217c388",
-      "download_count": 48,
+      "download_count": 51,
       "created_at": "2026-12-29T14:58:24Z",
       "updated_at": "2026-12-29T14:58:25Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2329129,
       "digest": "sha256:644ec3114f0b99b835f9cf0582213ead65c309472ac8c51271f0a5bffdf5a48c",
-      "download_count": 59,
+      "download_count": 80,
       "created_at": "2026-12-29T14:58:25Z",
       "updated_at": "2026-12-29T14:58:30Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2142605,
       "digest": "sha256:8b9931275f01987ac2773289b5b3a3c22925e53e3f1ca1679e469db64a1e1042",
-      "download_count": 86,
+      "download_count": 136,
       "created_at": "2026-12-29T14:58:30Z",
       "updated_at": "2026-12-29T14:58:33Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2277083,
       "digest": "sha256:81681121ef11086f22c70ed17c11215036ce1c10996533aeae12f2ecc3bf34a4",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-29T14:58:37Z",
       "updated_at": "2026-12-29T14:58:41Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_freebsd_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2297237,
       "digest": "sha256:a54833b072161960dd3d48e687b27497654fb87e64ec4d5f99731e46d3ddf393",
-      "download_count": 902,
+      "download_count": 1121,
       "created_at": "2026-12-29T14:58:41Z",
       "updated_at": "2026-12-29T14:58:44Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2069126,
       "digest": "sha256:a077d60ee0769edcfaa1142ff4a7725f93605070a5481c9696096f760e91de37",
-      "download_count": 85,
+      "download_count": 129,
       "created_at": "2026-12-29T14:58:44Z",
       "updated_at": "2026-12-29T14:58:48Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2266619,
       "digest": "sha256:fc09c924ebcee2658ac1560acc5d4cd7887a7bde0c0844d496cc32ac7045d6f7",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-29T14:58:48Z",
       "updated_at": "2026-12-29T14:58:51Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_netbsd_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2275602,
       "digest": "sha256:3f9970878c6bef1228209dd67b344e76f3988be5d3645183db9c1218dab62d93",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-29T14:58:51Z",
       "updated_at": "2026-12-29T14:58:55Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_openbsd_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2378447,
       "digest": "sha256:6a97f8c0bc7dd357bada834b4db16b8fd3e5cb98b9620470289ad7bb2a3a4cce",
-      "download_count": 91,
+      "download_count": 124,
       "created_at": "2026-12-29T14:58:55Z",
       "updated_at": "2026-12-29T14:58:58Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/minify_windows_amd64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3921854,
       "digest": "sha256:89a5bf27855f08aad831f71a7b36764ebd73f1ed3d69ee5075ffecaf1e5e9c22",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-29T15:02:58Z",
       "updated_at": "2026-12-29T15:03:01Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/tdewolff_minify-2.25.1-cp310-cp310-win_amd64.whl"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 6577,
       "digest": "sha256:52ad22a2c7dd7a16e5c8490b92c597b9bfe289c8be006bd3fd26ab2e5a80548f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-29T15:02:58Z",
       "updated_at": "2026-12-29T15:02:59Z",
       "browser_download_url": "https://github.com/tdewolff/minify/releases/download/v2.25.1/tdewolff_minify-2.25.1.tar.gz"
